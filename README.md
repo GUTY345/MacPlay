@@ -56,6 +56,14 @@ Get the latest installer from the [Releases](https://github.com/GUTY345/MacPlay/
 - Completed **English / Thai** localization across all screens.
 - Security hardening: sandbox container paths are sanitized (app bundle ID validation) and downloads require **https**.
 
+### Support the project
+
+If MacPlay is useful to you, you can support its development via **PromptPay / Thai QR Payment** (accepts all Thai banks):
+
+<img src="support-qr.jpg" alt="Thai QR Payment — support MacPlay development" width="300">
+
+Scan the QR code with your banking app to send any amount. Thank you!
+
 ### Disclaimer
 
 MacPlay is provided as-is for personal use with your own legally obtained, decrypted `.ipa` files. Always back up your game data and saves.
@@ -113,6 +121,14 @@ MacPlay is provided as-is for personal use with your own legally obtained, decry
 - **ไลบรารี CPU spoof** (`IPA2MacSpoof.dylib`) ถูกใส่ไว้ในตัวแอพและติดตั้งอัตโนมัติตอนเปิดเกม
 - แปลข้อความ **English / ไทย** ครบทุกหน้าจอ
 - เพิ่มความปลอดภัย: ตรวจสอบ bundle ID ก่อนสร้าง path ใน sandbox container และบังคับดาวน์โหลดผ่าน **https**
+
+### สนับสนุนการพัฒนา
+
+ถ้า MacPlay มีประโยชน์กับคุณ สามารถสนับสนุนการพัฒนาผ่าน **PromptPay / Thai QR Payment** (รองรับทุกธนาคารในไทย):
+
+<img src="support-qr.jpg" alt="Thai QR Payment — สนับสนุนการพัฒนา MacPlay" width="300">
+
+สแกน QR ด้วยแอปธนาคารเพื่อโอนตามจำนวนที่ต้องการ ขอบคุณครับ!
 
 ### ข้อควรระวัง
 
