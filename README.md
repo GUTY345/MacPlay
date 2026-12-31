@@ -19,7 +19,7 @@ Get the latest installer from the [Releases](https://github.com/GUTY345/MacPlay/
 ### Requirements
 
 - **Mac:** Apple Silicon (`arm64` — M1 or newer)
-- **OS:** macOS 13.0 or later
+- **OS:** macOS 26.0 or later
 - **Input:** Decrypted `.ipa` files (FairPlay-encrypted App Store binaries are not supported)
 
 ### Installation
@@ -62,7 +62,7 @@ MacPlay is provided as-is for personal use with your own legally obtained, decry
 ### ความต้องการของระบบ
 
 - **Mac:** Apple Silicon (`arm64` — M1 ขึ้นไป)
-- **ระบบปฏิบัติการ:** macOS 13.0 ขึ้นไป
+- **ระบบปฏิบัติการ:** macOS 26.0 ขึ้นไป
 - **ไฟล์นำเข้า:** ไฟล์ `.ipa` ที่ถอดรหัสแล้ว (ไม่รองรับไฟล์ที่ติด FairPlay จาก App Store)
 
 ### วิธีติดตั้ง
