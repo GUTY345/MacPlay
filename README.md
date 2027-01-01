@@ -26,7 +26,8 @@
 
 | Version | Installer | Notes |
 | :--- | :--- | :--- |
-| **v1.0.0** (Latest) | [**MacPlay-1.0.0.dmg**](https://github.com/GUTY345/MacPlay/releases/download/v1.0.0/MacPlay-1.0.0.dmg) | Apple Silicon · ad-hoc signed |
+| **v1.1.0** (Latest) | [**MacPlay-1.1.0.dmg**](https://github.com/GUTY345/MacPlay/releases/download/v1.1.0/MacPlay-1.1.0.dmg) | Apple Silicon · ad-hoc signed |
+| v1.0.0 | [MacPlay-1.0.0.dmg](https://github.com/GUTY345/MacPlay/releases/download/v1.0.0/MacPlay-1.0.0.dmg) | Apple Silicon · ad-hoc signed |
 
 Or browse all builds on the [Releases](https://github.com/GUTY345/MacPlay/releases) page.
 
@@ -40,7 +41,7 @@ Or browse all builds on the [Releases](https://github.com/GUTY345/MacPlay/releas
 
 ### Installation
 
-1. Download **`MacPlay-1.0.0.dmg`** from [Releases](https://github.com/GUTY345/MacPlay/releases/tag/v1.0.0).
+1. Download **`MacPlay-1.1.0.dmg`** from [Releases](https://github.com/GUTY345/MacPlay/releases/tag/v1.1.0).
 2. Open the `.dmg` and drag **`MacPlay.app`** into your **Applications** folder.
 3. On first launch, right-click `MacPlay.app` → **Open** (the build is ad-hoc signed, not notarized), or run:
 
@@ -53,6 +54,7 @@ xattr -cr /Applications/MacPlay.app
 **Converter & Library**
 - Drag & drop any decrypted `.ipa` to patch, re-sign, and install it into `~/Applications/IPA2Mac`.
 - Launch games, inspect app info, open save folders, or deep-delete (app + folder link + sandbox container) from the Library grid.
+- Input capability icons on Library cards: keyboard / gamepad / touch for Mac Native (from catalog metadata), touch + gamepad for iOS.
 
 **Per-App Settings** — right-click any game → **Settings…**
 
@@ -66,11 +68,18 @@ xattr -cr /Applications/MacPlay.app
 
 **Performance & Store**
 - **Thermal-Aware Performance Mode:** applies low-overhead Metal runtime flags tuned to your Mac's `thermalState`, plus an optional Metal FPS HUD.
-- **MacPlay Store:** browse apps from a JSON repository URL, or paste a direct `.ipa` link to download, convert, and install (https only).
+- **MacPlay Store:** browse apps from a JSON repository URL, or paste a direct `.ipa` / GoFile (`gofile.io/d/…`) link to download, convert, and install (https only), with a progress bar and pause / resume / cancel controls.
 - **Sandbox & Entitlements:** toggle sandbox, network, user-selected files/folders, Bluetooth/USB controllers, microphone, and iPad mode.
 
 **Localization**
 - Full **English** and **ไทย (Thai)** UI, with auto system-language detection or manual switching in Settings.
+
+### What's new in 1.1.0
+
+- **GoFile downloads:** paste a `gofile.io/d/…` link (single file, or a folder with one `.ipa`/`.dmg`) into the Store or direct-URL loader.
+- **Store progress card:** percentage bar with pause / resume and cancel controls.
+- **Store fixes:** relative badports.com download links resolve correctly; HTML entities in titles render properly.
+- **Library input icons:** keyboard / gamepad / touch for Mac Native (catalog metadata), touch + gamepad for iOS.
 
 ### What's new in 1.0.0
 
@@ -104,7 +113,8 @@ MacPlay is provided as-is for personal use with your own legally obtained, decry
 
 | เวอร์ชัน | ตัวติดตั้ง | หมายเหตุ |
 | :--- | :--- | :--- |
-| **v1.0.0** (ล่าสุด) | [**MacPlay-1.0.0.dmg**](https://github.com/GUTY345/MacPlay/releases/download/v1.0.0/MacPlay-1.0.0.dmg) | Apple Silicon · เซ็นชื่อแบบ ad-hoc |
+| **v1.1.0** (ล่าสุด) | [**MacPlay-1.1.0.dmg**](https://github.com/GUTY345/MacPlay/releases/download/v1.1.0/MacPlay-1.1.0.dmg) | Apple Silicon · เซ็นชื่อแบบ ad-hoc |
+| v1.0.0 | [MacPlay-1.0.0.dmg](https://github.com/GUTY345/MacPlay/releases/download/v1.0.0/MacPlay-1.0.0.dmg) | Apple Silicon · เซ็นชื่อแบบ ad-hoc |
 
 ดู build ทั้งหมดได้ที่หน้า [Releases](https://github.com/GUTY345/MacPlay/releases)
 
@@ -120,7 +130,7 @@ MacPlay is provided as-is for personal use with your own legally obtained, decry
 
 ### วิธีติดตั้ง
 
-1. ดาวน์โหลด **`MacPlay-1.0.0.dmg`** จากหน้า [Releases](https://github.com/GUTY345/MacPlay/releases/tag/v1.0.0)
+1. ดาวน์โหลด **`MacPlay-1.1.0.dmg`** จากหน้า [Releases](https://github.com/GUTY345/MacPlay/releases/tag/v1.1.0)
 2. เปิดไฟล์ `.dmg` แล้วลาก **`MacPlay.app`** ไปวางในโฟลเดอร์ **Applications**
 3. เปิดครั้งแรกให้คลิกขวาที่ `MacPlay.app` → **Open** (build นี้เซ็นชื่อแบบ ad-hoc ยังไม่ notarize) หรือรันคำสั่ง:
 
@@ -133,6 +143,7 @@ xattr -cr /Applications/MacPlay.app
 **แปลงไฟล์และคลังเกม**
 - ลากไฟล์ `.ipa` (ที่ถอดรหัสแล้ว) มาวางเพื่อ patch, re-sign และติดตั้งลง `~/Applications/IPA2Mac` ได้ทันที
 - เปิดเกม ดูข้อมูล เปิดโฟลเดอร์เซฟ หรือลบแบบลึก (ตัวแอพ + ลิงก์โฟลเดอร์ + sandbox container) ได้จากหน้าคลังเกม
+- ไอคอนรองรับการควบคุมบนการ์ดในคลังเกม: คีย์บอร์ด / เกมแพด / ทัช สำหรับ Mac Native (ตาม metadata ของ catalog), ทัช + เกมแพด สำหรับ iOS
 
 **ตั้งค่ารายแอพ** — คลิกขวาที่เกม → **ตั้งค่า…**
 
@@ -146,11 +157,18 @@ xattr -cr /Applications/MacPlay.app
 
 **ประสิทธิภาพและ Store**
 - **Performance Mode (ปรับตามความร้อน):** ปรับ Metal runtime flags ให้เหมาะกับ `thermalState` ของเครื่อง พร้อมตัวเลือกเปิด Metal HUD (FPS)
-- **Store:** เลือกรายการแอพจากลิงก์ JSON repository หรือวางลิงก์ `.ipa` โดยตรงเพื่อดาวน์โหลด แปลง และติดตั้ง (รองรับเฉพาะ https)
+- **Store:** เลือกรายการแอพจากลิงก์ JSON repository หรือวางลิงก์ `.ipa` / GoFile (`gofile.io/d/…`) โดยตรงเพื่อดาวน์โหลด แปลง และติดตั้ง (รองรับเฉพาะ https) พร้อมหลอดความคืบหน้าและปุ่มหยุดชั่วคราว / เล่นต่อ / ยกเลิก
 - **Sandbox & Entitlements:** เปิด/ปิด sandbox, อินเทอร์เน็ต, การเลือกไฟล์/โฟลเดอร์, คอนโทรลเลอร์ Bluetooth/USB, ไมโครโฟน และโหมด iPad
 
 **หลายภาษา**
 - รองรับ **English** และ **ไทย** ครบทั้ง UI ตรวจจับภาษาจากเครื่องอัตโนมัติ หรือเลือกเองได้ในหน้าตั้งค่า
+
+### มีอะไรใหม่ใน 1.1.0
+
+- **รองรับลิงก์ GoFile:** วางลิงก์ `gofile.io/d/…` (ไฟล์เดี่ยว หรือโฟลเดอร์ที่มี `.ipa`/`.dmg` เดียว) ในช่องโหลดของ Store หรือ URL ตรง
+- **การ์ดความคืบหน้าการดาวน์โหลดใน Store:** หลอดเปอร์เซ็นต์ พร้อมปุ่มหยุดชั่วคราว / เล่นต่อ / ยกเลิก
+- **แก้บั๊ก Store:** ลิงก์ดาวน์โหลดแบบ relative ของ badports.com ใช้งานได้ถูกต้อง และชื่อเกมแสดง HTML entity ถูกต้อง
+- **ไอคอนรองรับการควบคุมในคลังเกม:** คีย์บอร์ด / เกมแพด / ทัช สำหรับ Mac Native (ตาม metadata ของ catalog), ทัช + เกมแพด สำหรับ iOS
 
 ### มีอะไรใหม่ใน 1.0.0
 
